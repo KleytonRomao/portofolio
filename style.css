@@ -1,0 +1,175 @@
+ @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap');
+    
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: #f0f0f5;
+      min-height: 100vh;
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 50px;
+      text-shadow:
+        0 0 5px #dcd6f7,
+        0 0 10px #b28de6,
+        0 0 15px #7b5dcf;
+    }
+    header h1 {
+      font-size: 3.8rem;
+      font-weight: 600;
+      letter-spacing: 3px;
+      margin-bottom: 10px;
+      background: linear-gradient(90deg, #f8f8ff, #a29bfe);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: glow 3s ease-in-out infinite alternate;
+    }
+    @keyframes glow {
+      from {
+        filter: drop-shadow(0 0 5px #a29bfe);
+      }
+      to {
+        filter: drop-shadow(0 0 20px #6c5ce7);
+      }
+    }
+    header p {
+      font-weight: 300;
+      font-size: 1.3rem;
+      letter-spacing: 1.2px;
+      color: #cfcfffcc;
+    }
+    section {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 25px 35px;
+      border-radius: 15px;
+      box-shadow:
+        0 8px 32px 0 rgba(31, 38, 135, 0.37);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      max-width: 850px;
+      width: 100%;
+      margin-bottom: 35px;
+      color: #e0e0f0;
+      transition: transform 0.3s ease;
+    }
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow:
+        0 15px 40px 0 rgba(99, 99, 255, 0.6);
+    }
+    h2 {
+      font-weight: 600;
+      font-size: 2rem;
+      margin-bottom: 20px;
+      border-bottom: 3px solid #a29bfe;
+      padding-bottom: 8px;
+      letter-spacing: 1.4px;
+      color: #dfe1ff;
+    }
+    ul {
+      list-style: none;
+      color: #cfcfffcc;
+    }
+    ul li {
+      margin-bottom: 18px;
+      font-weight: 300;
+      line-height: 1.5;
+      font-size: 1.1rem;
+    }
+    .skill-title {
+      font-weight: 600;
+      font-size: 1.25rem;
+      color: #b29aff;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .skill-title::before {
+      content: "✨";
+      font-size: 1.3rem;
+    }
+    .projects-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      justify-content: center;
+    }
+    .project-card {
+      background: linear-gradient(145deg, #7a6aff99, #5e4effcc);
+      border-radius: 12px;
+      padding: 22px 25px;
+      width: 260px;
+      box-shadow:
+        0 0 8px rgba(99, 99, 255, 0.5);
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      color: #f0f0f5;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .project-card:hover {
+      transform: scale(1.05) rotate(1deg);
+      box-shadow:
+        0 0 18px 5px #a29bfe;
+      background: linear-gradient(145deg, #8c7affcc, #6e59ffdd);
+    }
+    .project-card h3 {
+      font-weight: 600;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+      color: #e6e7ff;
+    }
+    .project-card p {
+      flex-grow: 1;
+      font-weight: 300;
+      font-size: 1rem;
+      color: #d6d7ffcc;
+      margin-bottom: 15px;
+    }
+    .project-card a {
+      align-self: flex-start;
+      color: #cfcfff;
+      font-weight: 500;
+      text-decoration: none;
+      border-bottom: 1.5px solid transparent;
+      transition: border-color 0.3s ease;
+    }
+    .project-card a:hover {
+      border-color: #d1cbff;
+    }
+    #contato ul li a {
+      color: #b3aaffcc;
+      font-weight: 400;
+      transition: color 0.3s ease;
+    }
+    #contato ul li a:hover {
+      color: #d1cbff;
+    }
+    footer {
+      margin-top: 40px;
+      font-weight: 300;
+      color: #bbbbeeaa;
+      letter-spacing: 0.8px;
+      font-size: 0.9rem;
+      text-align: center;
+      user-select: none;
+    }
+    @media(max-width: 720px) {
+      .projects-list {
+        flex-direction: column;
+        align-items: center;
+      }
+      .project-card {
+        width: 90%;
+      }
+    }
